@@ -1,0 +1,2 @@
+# Magazine
+AKHSSG Magazine
